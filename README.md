@@ -57,11 +57,13 @@ sequenceDiagram
     CLI->>SES: write running session
     loop each wave
         CLI->>EX: executeWave(tasks)
-        par parallel mode
+        par task 1
             EX->>API: messages.create (task 1)
+            API-->>EX: response (task 1)
+        and task 2
             EX->>API: messages.create (task 2)
+            API-->>EX: response (task 2)
         end
-        API-->>EX: responses
         EX-->>CLI: progress events
         CLI->>SES: update completedTaskIds
     end
