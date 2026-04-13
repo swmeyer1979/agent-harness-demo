@@ -1,0 +1,29 @@
+{
+  "project": "dependent-demo",
+  "tasks": [
+    {
+      "id": "schema",
+      "description": "Define database schema for users + posts",
+      "dependsOn": [],
+      "estimatedTokensIn": 12000,
+      "estimatedTokensOut": 5000,
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "migrations",
+      "description": "Generate SQL migrations from schema",
+      "dependsOn": ["schema"],
+      "estimatedTokensIn": 10000,
+      "estimatedTokensOut": 4000,
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "api",
+      "description": "Build REST API on top of migrations",
+      "dependsOn": ["migrations"],
+      "estimatedTokensIn": 28000,
+      "estimatedTokensOut": 12000,
+      "estimatedMinutes": 16
+    }
+  ]
+}

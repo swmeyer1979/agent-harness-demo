@@ -1,0 +1,29 @@
+{
+  "project": "simple-demo",
+  "tasks": [
+    {
+      "id": "lint-config",
+      "description": "Add ESLint + Prettier config",
+      "dependsOn": [],
+      "estimatedTokensIn": 6000,
+      "estimatedTokensOut": 2000,
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "ci-pipeline",
+      "description": "Add GitHub Actions CI pipeline",
+      "dependsOn": [],
+      "estimatedTokensIn": 8000,
+      "estimatedTokensOut": 3000,
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "readme-badges",
+      "description": "Add status badges to README",
+      "dependsOn": [],
+      "estimatedTokensIn": 4000,
+      "estimatedTokensOut": 1500,
+      "estimatedMinutes": 3
+    }
+  ]
+}
